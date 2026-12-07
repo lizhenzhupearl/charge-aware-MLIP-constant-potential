@@ -1,0 +1,185 @@
+{
+ "results": [
+  {
+   "name": "(i) map: (c) with zeroed charge row == (b) at a perturbed density",
+   "ok": true,
+   "detail": "max|diff| 2.22e-16"
+  },
+  {
+   "name": "(i) full wrapper outputs (energy, forces, density, mu): (c)-vs-(b) within 1e-10 or within 10x the (b)-vs-(b) rerun noise",
+   "ok": true,
+   "detail": "c-b {\"energy\": \"4.3e-14\", \"forces\": \"8.0e-10\", \"density_coefficients\": \"2.5e-14\", \"fermi_level\": \"4.7e-14\"} | b-b rerun {\"energy\": \"3.6e-14\", \"forces\": \"3.4e-09\", \"density_coefficients\": \"3.6e-14\", \"fermi_level\": \"4.7e-14\"}"
+  },
+  {
+   "name": "(i) sanity: a non-zero charge row changes the map and dF/dq_i != 0",
+   "ok": true,
+   "detail": "max|change| 2.53e-01, max|dF/dq| 6.29e+00"
+  },
+  {
+   "name": "(ii) forward on the triplet: M1b converged, no fallback",
+   "ok": true,
+   "detail": "converged in 19"
+  },
+  {
+   "name": "(ii) linearize_solve FD gradients incl. the charge-input row (<= 1e-2)",
+   "ok": true,
+   "detail": "worst rel 1.5e-05"
+  }
+ ],
+ "fd": [
+  {
+   "param": "field_dependent_charges_map.nonlinearity.mlp.layer0.weight[charge row, col 32]",
+   "scalar": "layer_pair_moment",
+   "analytic": -5.534513290892931e-06,
+   "fd": [
+    -5.534432816547974e-06,
+    -5.5343664980694865e-06
+   ],
+   "rel": 1.4540455633101042e-05
+  },
+  {
+   "param": "field_dependent_charges_map.nonlinearity.mlp.layer1.weight[2939]",
+   "scalar": "layer_pair_moment",
+   "analytic": 0.0008622294064835051,
+   "fd": [
+    0.0008622299525144067,
+    0.0008622299747015199
+   ],
+   "rel": 6.332775844766679e-07
+  },
+  {
+   "param": "field_dependent_charges_map.potential_embedding.prod.weight[354]",
+   "scalar": "layer_pair_moment",
+   "analytic": -0.0009179733591652045,
+   "fd": [
+    -0.0009179739579806903,
+    -0.0009179739488517079
+   ],
+   "rel": 6.423782550048023e-07
+  },
+  {
+   "param": "lr_source_maps.0.linear_1.weight[386]",
+   "scalar": "layer_pair_moment",
+   "analytic": -0.0003021480697285283,
+   "fd": [
+    -0.0003021467750259285,
+    -0.00030214676819545483
+   ],
+   "rel": 4.284993781224816e-06
+  },
+  {
+   "param": "interactions.0.linear_up.weight[2740]",
+   "scalar": "layer_pair_moment",
+   "analytic": -5.916556757138731e-05,
+   "fd": [
+    -5.9165519983306325e-05,
+    -5.916546055168003e-05
+   ],
+   "rel": 8.043205353655864e-07
+  },
+  {
+   "param": "field_dependent_charges_map.nonlinearity.mlp.layer0.weight[charge row, col 32]",
+   "scalar": "layer_charge",
+   "analytic": 1.8366744883956374e-06,
+   "fd": [
+    1.8366630005067774e-06,
+    1.8366600558136768e-06
+   ],
+   "rel": 6.2547222888423065e-06
+  },
+  {
+   "param": "field_dependent_charges_map.nonlinearity.mlp.layer1.weight[2939]",
+   "scalar": "layer_charge",
+   "analytic": -0.00028268902731631813,
+   "fd": [
+    -0.0002826893377998359,
+    -0.0002826893512352692
+   ],
+   "rel": 1.0983205810461573e-06
+  },
+  {
+   "param": "field_dependent_charges_map.potential_embedding.prod.weight[354]",
+   "scalar": "layer_charge",
+   "analytic": 0.0003024060407090163,
+   "fd": [
+    0.0003024063727219157,
+    0.0003024063655304027
+   ],
+   "rel": 1.0741221858818673e-06
+  },
+  {
+   "param": "lr_source_maps.0.linear_1.weight[386]",
+   "scalar": "layer_charge",
+   "analytic": 0.00010166165319214518,
+   "fd": [
+    0.00010166149995828946,
+    0.00010166150238256551
+   ],
+   "rel": 1.4834460677419886e-06
+  },
+  {
+   "param": "interactions.0.linear_up.weight[2740]",
+   "scalar": "layer_charge",
+   "analytic": 2.0008848122326952e-05,
+   "fd": [
+    2.000884867406176e-05,
+    2.0008852116403658e-05
+   ],
+   "rel": 2.7574540528527283e-08
+  },
+  {
+   "param": "field_dependent_charges_map.nonlinearity.mlp.layer0.weight[charge row, col 32]",
+   "scalar": "energy",
+   "analytic": 9.178054057227464e-05,
+   "fd": [
+    9.178009463539638e-05,
+    9.178044990676425e-05
+   ],
+   "rel": 9.878511264582582e-07
+  },
+  {
+   "param": "field_dependent_charges_map.nonlinearity.mlp.layer1.weight[2939]",
+   "scalar": "energy",
+   "analytic": -0.014580251125377553,
+   "fd": [
+    -0.014580268441477529,
+    -0.014580268725694621
+   ],
+   "rel": 1.1876393116686824e-06
+  },
+  {
+   "param": "field_dependent_charges_map.potential_embedding.prod.weight[354]",
+   "scalar": "energy",
+   "analytic": 0.015412386997238016,
+   "fd": [
+    0.015412405502956972,
+    0.015412405218739876
+   ],
+   "rel": 1.182262054549419e-06
+  },
+  {
+   "param": "lr_source_maps.0.linear_1.weight[386]",
+   "scalar": "energy",
+   "analytic": 0.005117695755552141,
+   "fd": [
+    0.005117690982103795,
+    0.005117691515010847
+   ],
+   "rel": 8.286036326753053e-07
+  },
+  {
+   "param": "interactions.0.linear_up.weight[2721]",
+   "scalar": "energy",
+   "analytic": 0.051980538152353754,
+   "fd": [
+    0.051980538167129,
+    0.05198053862898177
+   ],
+   "rel": 2.842456821273841e-10
+  }
+ ],
+ "m1b": {
+  "safe_solve": true,
+  "tot_floor": 0.01
+ }
+}

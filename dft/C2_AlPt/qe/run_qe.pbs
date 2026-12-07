@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=64:mpiprocs=64:ompthreads=1:mem=200gb
+#PBS -l walltime=12:00:00
+#PBS -j oe
+# C2 round 5: run pw.x in each dir of $DIRS.  qsub -v DIRS="a b" run_qe.pbs
+cd "$PBS_O_WORKDIR"
+source /etc/profile >/dev/null 2>&1
+module swap PrgEnv-cray PrgEnv-intel 2>/dev/null || module load PrgEnv-intel
+module load qe/7.4-icx24-mkl
+export OMP_NUM_THREADS=1
+for d in $DIRS; do ( cd $d && mpiexec -n 64 --cpu-bind core pw.x -nk 4 -in pw.in > pw.out 2>&1; grep '^!' pw.out | tail -1 ); done

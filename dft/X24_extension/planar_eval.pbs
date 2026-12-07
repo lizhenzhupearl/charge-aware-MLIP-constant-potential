@@ -1,0 +1,27 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=8:mem=32gb
+#PBS -l walltime=04:00:00
+#PBS -j oe
+# X24 evaluation pairings (valid + test): planar averages; copy of planar_x24.pbs, only the directory loop changed. Planar averages of CHGCAR and LOCPOT (same awk as X4/B2/X25), E_F, TOTEN, convergence. Run as a batch job.
+cd "$PBS_O_WORKDIR"
+pa() { awk -v T="$2" 'NR==3{a1=$1;a2=$2;a3=$3} NR==4{b1=$1;b2=$2;b3=$3} NR==5{c=sqrt($1^2+$2^2+$3^2); V=a1*(b2*$3-b3*$2)-a2*(b1*$3-b3*$1)+a3*(b1*$2-b2*$1)} NR==7{for(i=1;i<=NF;i++)nat+=$i}
+  NR>8+nat && !g && NF==3 {nx=$1;ny=$2;nz=$3;g=1;n=0;next}
+  g && n<nx*ny*nz {for(i=1;i<=NF;i++){k=int(n/(nx*ny)); s[k]+=$i; n++}; next}
+  g && n>=nx*ny*nz {exit}
+  END{printf "#%s c=%.4f nz=%d V=%.4f\n",T,c,nz,V; for(k=0;k<nz;k++) printf "%.6e\n", s[k]/(nx*ny)}' "$1" > "$3"; }
+O=planar_eval; mkdir -p $O; rm -f $O/DONE
+for c in $(ls -d eval_valid/* eval_test/*); do
+  for d in $c/D+*; do
+    [ -f $d/OUTCAR ] || continue
+    t=$(echo $d | tr '/' '_')
+    grep -q "aborting loop because EDIFF" $d/OUTCAR && echo 1 > $O/$t.conv || echo 0 > $O/$t.conv
+    [ -f $d/CHGCAR ] && [ ! -f $O/$t.rho ] && pa $d/CHGCAR rho $O/$t.rho
+    [ -f $d/LOCPOT ] && [ ! -f $O/$t.V ] && pa $d/LOCPOT V $O/$t.V
+    grep E-fermi $d/OUTCAR | tail -1 > $O/$t.efermi
+    grep "free  energy   TOTEN" $d/OUTCAR | tail -1 > $O/$t.toten
+  done &
+done
+wait
+echo ALLDONE > $O/DONE

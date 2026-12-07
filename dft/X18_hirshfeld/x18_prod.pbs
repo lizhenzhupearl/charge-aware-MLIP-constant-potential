@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=32:mpiprocs=32:ompthreads=1:mem=60gb
+#PBS -l walltime=06:00:00
+#PBS -j oe
+# X18 production: Hirshfeld charges (IVDW = 20), restarted from the stored CHGCAR. qsub -v LIST=listfile x18_prod.pbs
+# listfile: one "source_dir name" pair per line. Inputs are copied here inside the job; source directories are never modified.
+cd "$PBS_O_WORKDIR"
+source /etc/profile >/dev/null 2>&1
+module swap PrgEnv-cray PrgEnv-intel 2>/dev/null || module load PrgEnv-intel
+module load cray-hdf5 mkl/2024.0
+export OMP_NUM_THREADS=1
+VASP=$HOME/scratch/vasp.6.4.3/bin/vasp_std
+POT=$HOME/scratch/potpaw/PBE.64
+declare -A PSP=( [La]=La [Fe]=Fe_pv [As]=As [O]=O [Ca]=Ca_sv [F]=F [Al]=Al [Pt]=Pt )
+NP=$(wc -l < "$PBS_NODEFILE")
+BASE=$(cd "$PBS_O_WORKDIR/.." && pwd)          # dft/ : the list holds source paths relative to it
+mkdir -p run
+while read -u 3 src name; do                       # fd 3: mpiexec must not swallow the list from stdin
+  [ -z "$name" ] && continue
+  [ -f run/$name/DONE ] && continue
+  ( cd run && rm -rf $name && bash ../x18_prep.sh "$BASE/$src" $name && bash ../vdw_params.sh $name )
+  if [ ! -s run/$name/POSCAR ] || [ ! -s run/$name/CHGCAR ]; then echo "$name: PREP FAILED"; continue; fi
+  ( cd run/$name
+    rm -f POTCAR; for el in $(sed -n 6p POSCAR); do cat "$POT/${PSP[$el]}/POTCAR" >> POTCAR; done
+    mpiexec -n $NP --cpu-bind core $VASP > vasp.out 2>&1 < /dev/null
+    echo "$name: steps $(grep -c '^DAV\|^RMM' OSZICAR)  hirshfeld $(grep -c -i 'Hirshfeld charges' OUTCAR)  $(grep 'Elapsed' OUTCAR | awk '{print $4}') s"
+    rm -f WAVECAR CHG vaspout.h5 PROCAR DOSCAR LOCPOT vasprun.xml
+    grep -q -i "Hirshfeld charges" OUTCAR && touch DONE && rm -f CHGCAR )
+done 3< "$LIST"

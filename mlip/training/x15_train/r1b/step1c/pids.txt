@@ -1,0 +1,5 @@
+2996296 gpu5 linear_2026101902 step1c/fit_linear_2026101902.log
+2996297 gpu6 linear_1 step1c/fit_linear_1.log
+2996298 gpu7 linear_2 step1c/fit_linear_2.log
+launched 2026-10-20 06:24:46 UTC
+stopped 06:26:57 UTC: identical trajectory to 1b, see EXPERIMENTS

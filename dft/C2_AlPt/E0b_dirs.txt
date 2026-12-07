@@ -1,0 +1,15 @@
+E0b/stack_E400_K0.15
+E0b/stack_E500_K0.15
+E0b/stack_E600_K0.15
+E0b/stack_E500_K0.20
+E0b/stack_E500_K0.12
+E0b/isoAl_E400_K0.15
+E0b/isoAl_E500_K0.15
+E0b/isoAl_E600_K0.15
+E0b/isoAl_E500_K0.20
+E0b/isoAl_E500_K0.12
+E0b/isoPt_E400_K0.15
+E0b/isoPt_E500_K0.15
+E0b/isoPt_E600_K0.15
+E0b/isoPt_E500_K0.20
+E0b/isoPt_E500_K0.12

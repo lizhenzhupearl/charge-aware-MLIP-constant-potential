@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=32:mpiprocs=32:ompthreads=1:mem=60gb
+#PBS -l walltime=04:00:00
+#PBS -j oe
+# X23 (from PS1 / X4 run_series.pbs; PSP map = Paper B grids): run a list of single-point directories sequentially.  qsub -v DIRS="a b c" run_series.pbs
+cd "$PBS_O_WORKDIR"
+source /etc/profile >/dev/null 2>&1
+module swap PrgEnv-cray PrgEnv-intel 2>/dev/null || module load PrgEnv-intel
+module load cray-hdf5 mkl/2024.0
+export OMP_NUM_THREADS=1
+VASP=$HOME/scratch/vasp.6.4.3/bin/vasp_std
+POT=$HOME/scratch/potpaw/PBE.64
+declare -A PSP=( [La]=La [Fe]=Fe_pv [As]=As [O]=O [Ca]=Ca_sv [F]=F [Bi]=Bi [Pb]=Pb_d [Sb]=Sb [Si]=Si [Cr]=Cr_pv [Co]=Co [Ni]=Ni_pv [Pd]=Pd [Y]=Y_sv )
+NP=$(wc -l < "$PBS_NODEFILE")
+for d in $DIRS; do
+  ( cd "$d" || exit
+    rm -f POTCAR; for el in $(sed -n 6p POSCAR); do cat "$POT/${PSP[$el]}/POTCAR" >> POTCAR; done
+    echo "=== $d  $(date)  POTCAR: $(grep TITEL POTCAR | awk '{print $4}' | tr '\n' ' ')"
+    mpiexec -n $NP --cpu-bind core $VASP > vasp.out 2>&1
+    echo "$d: $(grep ' F=' OSZICAR | tail -1)  pressure: $(grep 'external pressure' OUTCAR | tail -1 | awk '{print $4}') kB  PSMAXN: $(grep -c PSMAXN vasp.out)"
+    rm -f WAVECAR CHG )   # keep CHGCAR + LOCPOT for X4 analysis
+done

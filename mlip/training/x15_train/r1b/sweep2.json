@@ -1,0 +1,37 @@
+{
+ "B0": {
+  "safe_solve": true
+ },
+ "B0+cap150": {
+  "safe_solve": true,
+  "max_steps": 150
+ },
+ "B0+cap300": {
+  "safe_solve": true,
+  "max_steps": 300
+ },
+ "B0+hist16": {
+  "safe_solve": true,
+  "history": 16
+ },
+ "B0+beta0.05": {
+  "safe_solve": true,
+  "beta": 0.05
+ },
+ "B0+tot_floor0.01": {
+  "safe_solve": true,
+  "tot_floor": 0.01
+ },
+ "B0+mu_clamp0.1": {
+  "safe_solve": true,
+  "mu_clamp": 0.1
+ },
+ "B0+norestart": {
+  "safe_solve": true,
+  "restart_factor": 1e+30
+ },
+ "B0+grace4": {
+  "safe_solve": true,
+  "restart_grace": 4
+ }
+}

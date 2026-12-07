@@ -1,0 +1,20 @@
+name,layer,kind,order,source,formula,thickness_A,a,b,c,magmom
+ORACLE_LaFeAsO_X4D15_anion,FeAs,anion,NM,X4_validation/LaFeAsO/D+15.00_anion/POSCAR,Fe4As4,2.542,5.758,5.6896,24.542,
+Pb2F2_Ni2As2_anion_NM,Ni2As2,anion,NM,P1_core_phonon/Pb2F2_Ni2As2/tight_relax/CONTCAR,Ni2As2,2.246,4.1512,4.1512,24.246,
+Y2O2_Ni2As2_anion_NM,Ni2As2,anion,NM,P2_ext_phonon/Y2O2_Ni2As2/tight_relax/CONTCAR,Ni2As2,2.441,3.9852,3.9852,24.441,
+La2O2_Pd2As2_anion_NM,Pd2As2,anion,NM,P2_ext_phonon/La2O2_Pd2As2/tight_relax/CONTCAR,As2Pd2,2.656,4.2538,4.2538,24.656,
+Pb2F2_Pd2As2_anion_NM,Pd2As2,anion,NM,P1_core_phonon/Pb2F2_Pd2As2/tight_relax/CONTCAR,As2Pd2,2.563,4.3342,4.3342,24.563,
+Y2O2_Co2As2_anion_NM,Co2As2,anion,NM,P2_ext_phonon/Y2O2_Co2As2/tight_relax/CONTCAR,Co2As2,2.475,3.9235,3.9235,24.475,
+Bi2O2_Co2As2_anion_NM,Co2As2,anion,NM,P1_core_phonon/Bi2O2_Co2As2/tight_relax/CONTCAR,Co2As2,2.461,3.948,3.948,24.461,
+Bi2O2_Cr2As2_anion_NM,Cr2As2,anion,NM,P1_core_phonon/Bi2O2_Cr2As2/tight_relax/CONTCAR,Cr2As2,3.096,3.9238,3.9238,25.096,
+Bi2O2_Fe2As2_anion_NM,Fe2As2,anion,NM,P1_core_phonon/Bi2O2_Fe2As2/tight_relax/CONTCAR,Fe4As4,2.672,5.614,5.5342,24.672,
+Pb2F2_Cr2Si2_anion_NM,Cr2Si2,anion,NM,P1_core_phonon/Pb2F2_Cr2Si2/tight_relax/CONTCAR,Cr2Si2,2.073,4.2799,4.2799,24.073,
+Pb2F2_Fe2Bi2_anion_NM,Fe2Bi2,anion,NM,P1_core_phonon/Pb2F2_Fe2Bi2/tight_relax/CONTCAR,Fe2Bi2,3.932,3.8829,3.8829,25.932,
+Y2O2_Co2As2_anion_FM,Co2As2,anion,FM,P2_ext_phonon/Y2O2_Co2As2/tight_relax/CONTCAR,Co2As2,2.475,3.9235,3.9235,24.475,3 3 0 0
+Bi2O2_Cr2As2_anion_checker,Cr2As2,anion,checker,P1_core_phonon/Bi2O2_Cr2As2/tight_relax/CONTCAR,Cr2As2,3.096,3.9238,3.9238,25.096,3 -3 0 0
+Pb2F2_Cr2Si2_anion_FM,Cr2Si2,anion,FM,P1_core_phonon/Pb2F2_Cr2Si2/tight_relax/CONTCAR,Cr2Si2,2.073,4.2799,4.2799,24.073,3 3 0 0
+Pb2F2_Fe2Bi2_anion_FM,Fe2Bi2,anion,FM,P1_core_phonon/Pb2F2_Fe2Bi2/tight_relax/CONTCAR,Fe2Bi2,3.932,3.8829,3.8829,25.932,0 0 3 3
+Bi2O2_Co2As2_cation_NM,Bi2O2,cation,NM,P1_core_phonon/Bi2O2_Co2As2/tight_relax/CONTCAR,Bi2O2,2.57,3.948,3.948,24.57,
+Bi2O2_Cr2As2_cation_NM,Bi2O2,cation,NM,P1_core_phonon/Bi2O2_Cr2As2/tight_relax/CONTCAR,Bi2O2,2.573,3.9238,3.9238,24.573,
+Bi2O2_Fe2As2_cation_NM,Bi2O2,cation,NM,P1_core_phonon/Bi2O2_Fe2As2/tight_relax/CONTCAR,Bi4O4,2.563,5.614,5.5342,24.563,
+Pb2F2_Ni2As2_cation_NM,Pb2F2,cation,NM,P1_core_phonon/Pb2F2_Ni2As2/tight_relax/CONTCAR,Pb2F2,3.077,4.1512,4.1512,25.077,

@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=32:mpiprocs=32:ompthreads=1:mem=60gb
+#PBS -l walltime=02:00:00
+#PBS -j oe
+# X18: Hirshfeld charges (IVDW = 20) restarted from the stored CHGCAR. qsub -v DIRS="a b c" x18_series.pbs
+cd "$PBS_O_WORKDIR"
+source /etc/profile >/dev/null 2>&1
+module swap PrgEnv-cray PrgEnv-intel 2>/dev/null || module load PrgEnv-intel
+module load cray-hdf5 mkl/2024.0
+export OMP_NUM_THREADS=1
+VASP=$HOME/scratch/vasp.6.4.3/bin/vasp_std
+POT=$HOME/scratch/potpaw/PBE.64
+declare -A PSP=( [La]=La [Fe]=Fe_pv [As]=As [O]=O [Ca]=Ca_sv [F]=F [Al]=Al [Pt]=Pt )
+NP=$(wc -l < "$PBS_NODEFILE")
+for d in $DIRS; do
+  ( cd "$d" || exit
+    [ -f DONE ] && exit
+    rm -f POTCAR; for el in $(sed -n 6p POSCAR); do cat "$POT/${PSP[$el]}/POTCAR" >> POTCAR; done
+    echo "=== $d  $(date)"
+    mpiexec -n $NP --cpu-bind core $VASP > vasp.out 2>&1
+    echo "$d: $(grep ' F=' OSZICAR | tail -1)  steps $(grep -c '^DAV\|^RMM' OSZICAR)  hirshfeld lines $(grep -c -i hirshfeld OUTCAR)  $(grep 'Elapsed' OUTCAR)"
+    rm -f WAVECAR CHG vaspout.h5 PROCAR DOSCAR
+    grep -q -i "Hirshfeld charges" OUTCAR && touch DONE && rm -f CHGCAR )   # the copied CHGCAR is removed only after success
+done

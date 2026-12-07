@@ -1,0 +1,24 @@
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-1.32466006 config_type=atom compound=atom source=X24 name=atoms/Bi total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Bi       7.00000000       7.30000000       7.60000000      -0.00000700      -0.00001600      -0.00000000        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-0.61803241 config_type=atom compound=atom source=X24 name=atoms/Pb total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Pb       7.00000000       7.30000000       7.60000000      -0.00003700      -0.00020900      -0.00000000        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-1.47853174 config_type=atom compound=atom source=X24 name=atoms/Y total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Y        7.00000000       7.30000000       7.60000000      -0.00003100       0.00003100       0.00000000        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-0.61141142 config_type=atom compound=atom source=X24 name=atoms/Ni total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Ni       7.00000000       7.30000000       7.60000000       0.00397400      -0.00027100      -0.00387500        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-1.47580903 config_type=atom compound=atom source=X24 name=atoms/Pd total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Pd       7.00000000       7.30000000       7.60000000      -0.00018000       0.00011500      -0.00000000        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-2.00508769 config_type=atom compound=atom source=X24 name=atoms/Co total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Co       7.00000000       7.30000000       7.60000000      -0.00020900      -0.00018900      -0.00007700        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-5.44635 config_type=atom compound=atom source=X24 name=atoms/Cr total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Cr       7.00000000       7.30000000       7.60000000      -0.00085800       0.00021500       0.00000200        0
+1
+Lattice="15.0 0.0 0.0 0.0 15.5 0.0 0.0 0.0 16.0" Properties=species:S:1:pos:R:3:REF_forces:R:3:molID:I:1 REF_energy=-0.81431323 config_type=atom compound=atom source=X24 name=atoms/Si total_charge=0.0 fermi_level=0.0 external_field="0.0 0.0 0.0" pbc="T T T"
+Si       7.00000000       7.30000000       7.60000000      -0.00001300       0.00002500      -0.00000100        0

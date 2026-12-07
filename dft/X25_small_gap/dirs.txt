@@ -1,0 +1,12 @@
+LaFeAsO/D+02.00_cation
+LaFeAsO/D+02.00_anion
+LaFeAsO/D+03.00_cation
+LaFeAsO/D+03.00_anion
+LaFeAsO/D+04.00_cation
+LaFeAsO/D+04.00_anion
+CaFeAsF/D+02.00_cation
+CaFeAsF/D+02.00_anion
+CaFeAsF/D+03.00_cation
+CaFeAsF/D+03.00_anion
+CaFeAsF/D+04.00_cation
+CaFeAsF/D+04.00_anion

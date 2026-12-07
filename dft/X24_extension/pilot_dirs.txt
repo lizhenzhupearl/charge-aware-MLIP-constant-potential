@@ -1,0 +1,7 @@
+pilot/Pb2F2_Ni2As2/D+00.00
+pilot/Pb2F2_Ni2As2/D+06.00
+pilot/Pb2F2_Ni2As2/D+15.00
+pilot/Pb2F2_Ni2As2/D+15.00_cation
+pilot/Pb2F2_Ni2As2/D+15.00_anion
+pilot/Pb2F2_Ni2As2/D+30.00_anion_q+0.15
+pilot/Pb2F2_Ni2As2/D+30.00_cation_q-0.15

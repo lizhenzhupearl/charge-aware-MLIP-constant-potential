@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=4:mem=16gb
+#PBS -l walltime=01:00:00
+#PBS -j oe
+#PBS -N X24-convert
+cd "$PBS_O_WORKDIR"
+module load miniforge3/23.10 && eval "$(conda shell.bash hook)" && conda activate $HOME/miniconda3/envs/mace
+python analysis/convert_x24.py . analysis/xyz > analysis/convert_x24.log 2>&1
+echo done $?

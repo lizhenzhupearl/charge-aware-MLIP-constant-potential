@@ -1,0 +1,143 @@
+{
+ "stacks": {
+  "X2_physics_probe/LaFeAsO/D+06.00": {
+   "comp": "LaFeAsO",
+   "D": 6,
+   "iso_cation": "X4_validation/LaFeAsO/D+06.00_cation",
+   "iso_anion": "X4_validation/LaFeAsO/D+06.00_anion",
+   "Q_ind": 0.279,
+   "delta_ind": 2.65,
+   "h_c": 1.2392099295891823,
+   "h_a": 1.271122306064428,
+   "g": 4.840199999999999,
+   "A": 32.76035961506947,
+   "P_ref": 0.7198663468736788,
+   "dphi_from_label": 1.6876056953051355,
+   "dphi_X4_table": 1.682
+  },
+  "X2_physics_probe/LaFeAsO/D+08.00": {
+   "comp": "LaFeAsO",
+   "D": 8,
+   "iso_cation": "X4_validation/LaFeAsO/D+08.00_cation",
+   "iso_anion": "X4_validation/LaFeAsO/D+08.00_anion",
+   "Q_ind": 0.215,
+   "delta_ind": 3.16,
+   "h_c": 1.2392099282839997,
+   "h_a": 1.2711223514388363,
+   "g": 5.840200000000001,
+   "A": 32.76035961506947,
+   "P_ref": 0.6095607200702049,
+   "dphi_from_label": 1.5914341281736233,
+   "dphi_X4_table": 1.593
+  },
+  "X2_physics_probe/LaFeAsO/D+10.00": {
+   "comp": "LaFeAsO",
+   "D": 10,
+   "iso_cation": "X4_validation/LaFeAsO/D+10.00_cation",
+   "iso_anion": "X4_validation/LaFeAsO/D+10.00_anion",
+   "Q_ind": 0.168,
+   "delta_ind": 3.44,
+   "h_c": 1.2392099273911406,
+   "h_a": 1.2711223824486648,
+   "g": 6.840199999999999,
+   "A": 32.76035961506947,
+   "P_ref": 0.49982791402654364,
+   "dphi_from_label": 1.5775994609903805,
+   "dphi_X4_table": 1.573
+  },
+  "X2_physics_probe/LaFeAsO/D+15.00": {
+   "comp": "LaFeAsO",
+   "D": 15,
+   "iso_cation": "X4_validation/LaFeAsO/D+15.00_cation",
+   "iso_anion": "X4_validation/LaFeAsO/D+15.00_anion",
+   "Q_ind": 0.104,
+   "delta_ind": 3.87,
+   "h_c": 1.239209926087991,
+   "h_a": 1.2711224276639932,
+   "g": 9.3402,
+   "A": 32.76035961506947,
+   "P_ref": 0.3317772823951032,
+   "dphi_from_label": 1.5711568707390395,
+   "dphi_X4_table": 1.577
+  },
+  "X2_physics_probe/CaFeAsF/D+06.00": {
+   "comp": "CaFeAsF",
+   "D": 6,
+   "iso_cation": "X4_validation/CaFeAsF/D+06.00_cation",
+   "iso_anion": "X4_validation/CaFeAsF/D+06.00_anion",
+   "Q_ind": 0.206,
+   "delta_ind": 2.27,
+   "h_c": 1.3267501808238062,
+   "h_a": 1.3412999999999995,
+   "g": 4.562629999999999,
+   "A": 30.511490242928623,
+   "P_ref": 0.508619168624852,
+   "dphi_from_label": 1.4004558959832778,
+   "dphi_X4_table": 1.401
+  },
+  "X2_physics_probe/CaFeAsF/D+08.00": {
+   "comp": "CaFeAsF",
+   "D": 8,
+   "iso_cation": "X4_validation/CaFeAsF/D+08.00_cation",
+   "iso_anion": "X4_validation/CaFeAsF/D+08.00_anion",
+   "Q_ind": 0.154,
+   "delta_ind": 2.78,
+   "h_c": 1.326750184975893,
+   "h_a": 1.3412999999999995,
+   "g": 5.562629999999999,
+   "A": 30.511490242928623,
+   "P_ref": 0.4194998642431437,
+   "dphi_from_label": 1.2707040928730136,
+   "dphi_X4_table": 1.274
+  },
+  "X2_physics_probe/CaFeAsF/D+10.00": {
+   "comp": "CaFeAsF",
+   "D": 10,
+   "iso_cation": "X4_validation/CaFeAsF/D+10.00_cation",
+   "iso_anion": "X4_validation/CaFeAsF/D+10.00_anion",
+   "Q_ind": 0.119,
+   "delta_ind": 3.06,
+   "h_c": 1.3267501877907506,
+   "h_a": 1.3412999999999995,
+   "g": 6.562629999999999,
+   "A": 30.511490242928623,
+   "P_ref": 0.3408189861735496,
+   "dphi_from_label": 1.2359743824095886,
+   "dphi_X4_table": 1.234
+  },
+  "X2_physics_probe/CaFeAsF/D+15.00": {
+   "comp": "CaFeAsF",
+   "D": 15,
+   "iso_cation": "X4_validation/CaFeAsF/D+15.00_cation",
+   "iso_anion": "X4_validation/CaFeAsF/D+15.00_anion",
+   "Q_ind": 0.074,
+   "delta_ind": 3.4,
+   "h_c": 1.3267501918586717,
+   "h_a": 1.3413000000000004,
+   "g": 9.062629999999999,
+   "A": 30.511490242928623,
+   "P_ref": 0.22451785709877087,
+   "dphi_from_label": 1.2425622351980474,
+   "dphi_X4_table": 1.235
+  }
+ },
+ "excluded": {
+  "X2_physics_probe/LaFeAsO/D+12.00": {
+   "splits": [
+    "valid",
+    "valid",
+    "valid"
+   ],
+   "reason": "not all three in train -> evaluation only"
+  },
+  "X2_physics_probe/CaFeAsF/D+12.00": {
+   "splits": [
+    "valid",
+    "valid",
+    "valid"
+   ],
+   "reason": "not all three in train -> evaluation only"
+  }
+ },
+ "formula": "P_ref = (Q_ind/2)(h_c + h_a + delta_ind)"
+}

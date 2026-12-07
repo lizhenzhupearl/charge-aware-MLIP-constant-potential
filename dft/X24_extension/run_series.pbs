@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=32:mpiprocs=32:ompthreads=1:mem=60gb
+#PBS -l walltime=06:00:00
+#PBS -j oe
+# X24 data (from the pilot script, X23 run_series.pbs; PSP map = Paper B grids): run a list of single-point directories sequentially.  qsub -v DIRS="a b c" run_series.pbs
+cd "$PBS_O_WORKDIR"
+source /etc/profile >/dev/null 2>&1
+module swap PrgEnv-cray PrgEnv-intel 2>/dev/null || module load PrgEnv-intel
+module load cray-hdf5 mkl/2024.0
+export OMP_NUM_THREADS=1
+VASP=$HOME/scratch/vasp.6.4.3/bin/vasp_std
+POT=$HOME/scratch/potpaw/PBE.64
+declare -A PSP=( [La]=La [Fe]=Fe_pv [As]=As [O]=O [Ca]=Ca_sv [F]=F [Bi]=Bi [Pb]=Pb_d [Sb]=Sb [Si]=Si [Cr]=Cr_pv [Co]=Co [Ni]=Ni_pv [Pd]=Pd [Y]=Y_sv )
+NP=$(wc -l < "$PBS_NODEFILE")
+for d in $DIRS; do
+  ( cd "$d" || exit
+    rm -f POTCAR; for el in $(sed -n 6p POSCAR); do cat "$POT/${PSP[$el]}/POTCAR" >> POTCAR; done
+    if [ -f QCHARGE ]; then N0=$($HOME/miniconda3/bin/python3 - <<PY
+z=[float(l.split()[5]) for l in open("POTCAR") if "ZVAL" in l]
+n=[int(x) for x in open("POSCAR").read().split("\n")[6].split()]
+q=float(open("QCHARGE").read())
+print("%.4f" % (sum(a*b for a,b in zip(z,n))-q))
+PY
+); grep -q NELECT INCAR || echo "   NELECT  = $N0" >> INCAR; fi
+    echo "=== $d  $(date)  POTCAR: $(grep TITEL POTCAR | awk '{print $4}' | tr '\n' ' ')"
+    mpiexec -n $NP --cpu-bind core $VASP > vasp.out 2>&1
+    echo "$d: time $(grep "Elapsed time" OUTCAR | awk "{print \$4}") s  $(grep ' F=' OSZICAR | tail -1)  pressure: $(grep 'external pressure' OUTCAR | tail -1 | awk '{print $4}') kB  PSMAXN: $(grep -c PSMAXN vasp.out)"
+    rm -f WAVECAR CHG )   # keep CHGCAR + LOCPOT for X4 analysis
+done

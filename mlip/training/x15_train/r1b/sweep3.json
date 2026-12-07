@@ -1,0 +1,17 @@
+{
+ "B0": {
+  "safe_solve": true
+ },
+ "B0+tf0.003": {
+  "safe_solve": true,
+  "tot_floor": 0.003
+ },
+ "B0+tf0.01": {
+  "safe_solve": true,
+  "tot_floor": 0.01
+ },
+ "B0+tf0.03": {
+  "safe_solve": true,
+  "tot_floor": 0.03
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "M1": {},
+ "cap150": {
+  "max_steps": 150
+ },
+ "beta0.05": {
+  "beta": 0.05
+ },
+ "hist4": {
+  "history": 4
+ },
+ "hist16": {
+  "history": 16
+ },
+ "mu_clamp0.1": {
+  "mu_clamp": 0.1
+ },
+ "tot_floor0.01": {
+  "tot_floor": 0.01
+ },
+ "tot_floor0.05": {
+  "tot_floor": 0.05
+ },
+ "safe_solve": {
+  "safe_solve": true
+ }
+}

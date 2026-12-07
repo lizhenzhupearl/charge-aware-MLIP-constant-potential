@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.model
+POTCAR*
+OUTCAR*
+CHGCAR*
+LOCPOT*
+WAVECAR*
+vasprun.xml
+.DS_Store

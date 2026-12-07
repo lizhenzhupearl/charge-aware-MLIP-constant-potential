@@ -1,0 +1,4 @@
+{"_source": "x17_extrap_ef.py output 2026-10-26 (GPU server), test_extrap.xyz n=24 (stacks + isolated layers, D 18-30 A); values copied verbatim from the printed EXTRAP lines",
+ "step3/full_s1": [13.14, 4.09], "step3/full_s2": [13.07, 2.65], "step3/efonly_s1": [1.61, 0.85],
+ "step3c/full_r75": [0.84, 1.35], "step3d/full_r75_s2": [0.35, 1.15], "step3c/efonly_r75": [1.18, 0.77], "step3d/efonly_r75_s2": [1.62, 0.75],
+ "step3d/full_r9_s1": [0.31, 1.24], "step3d/full_r9_s2": [0.29, 1.06], "ta/A1_s1": [0.49, 1.28], "ta/A2_s1": [1.45, 0.93]}

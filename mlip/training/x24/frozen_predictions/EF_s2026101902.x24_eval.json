@@ -1,0 +1,1981 @@
+{
+ "run": "runs/EF_s2026101902",
+ "train_pairings": {
+  "Bi2O2_Cr2As2": [
+   {
+    "D": 6,
+    "Q": 0.3870406225271249,
+    "Q_dft": 0.2574703902150468,
+    "Q_ratio": 1.5032432358682382,
+    "dmu": 1.7393749727586498,
+    "dmu_dft": 1.8421776842105264,
+    "Eint_meV": -485.30362036196806
+   },
+   {
+    "D": 8,
+    "Q": 0.2528444136736817,
+    "Q_dft": 0.19661172564448498,
+    "Q_ratio": 1.2860088219299655,
+    "dmu": 1.7392924617853374,
+    "dmu_dft": 1.842278529411765,
+    "Eint_meV": -235.81213780772714
+   },
+   {
+    "D": 10,
+    "Q": 0.18006530430939915,
+    "Q_dft": 0.15627371770632786,
+    "Q_ratio": 1.152243044782366,
+    "dmu": 1.739288250278332,
+    "dmu_dft": 1.8423250588235294,
+    "Eint_meV": -156.96902443583838
+   },
+   {
+    "D": 12,
+    "Q": 0.13847672586323911,
+    "Q_dft": 0.12813319637930726,
+    "Q_ratio": 1.0807248221086465,
+    "dmu": 1.7392881140340513,
+    "dmu_dft": 1.842790315789474,
+    "Eint_meV": -120.4895301382578
+   },
+   {
+    "D": 15,
+    "Q": 0.10254591150462355,
+    "Q_dft": 0.09958706839779935,
+    "Q_ratio": 1.0297111176624372,
+    "dmu": 1.7392881111882323,
+    "dmu_dft": 1.8426042941176464,
+    "Eint_meV": -89.18141769923693
+   },
+   {
+    "D": 18,
+    "Q": 0.08139589999219243,
+    "Q_dft": 0.08091941245320709,
+    "Q_ratio": 1.0058884206464163,
+    "dmu": 1.739288111184564,
+    "dmu_dft": 1.8423745882352938,
+    "Eint_meV": -70.7855478798507
+   },
+   {
+    "D": 20,
+    "Q": 0.07155649626521621,
+    "Q_dft": 0.07181297637919998,
+    "Q_ratio": 0.9964284990413229,
+    "dmu": 1.739288111184568,
+    "dmu_dft": 1.8423064117647057,
+    "Eint_meV": -62.22868936011139
+   },
+   {
+    "D": 25,
+    "Q": 0.05495011534125438,
+    "Q_dft": 0.05596133996245793,
+    "Q_ratio": 0.9819299426732466,
+    "dmu": 1.7392881111845058,
+    "dmu_dft": 1.8424044117647056,
+    "Eint_meV": -47.787041223955384
+   },
+   {
+    "D": 30,
+    "Q": 0.04459969828326882,
+    "Q_dft": 0.04578580143206036,
+    "Q_ratio": 0.9740945203164882,
+    "dmu": 1.739288111184449,
+    "dmu_dft": 1.8422202941176469,
+    "Eint_meV": -38.785862494350454
+   }
+  ],
+  "Bi2O2_Fe2Bi2": [
+   {
+    "D": 6,
+    "Q": 0.09634599569384061,
+    "Q_dft": 0.11365546413996083,
+    "Q_ratio": 0.8477022765504305,
+    "dmu": 0.6050622447806093,
+    "dmu_dft": 0.9215012941176477,
+    "Eint_meV": -170.31835878203339
+   },
+   {
+    "D": 8,
+    "Q": 0.06973759616420638,
+    "Q_dft": 0.0902596335862686,
+    "Q_ratio": 0.7726332735170302,
+    "dmu": 0.605067581906265,
+    "dmu_dft": 0.9215968235294119,
+    "Eint_meV": -33.96370778101954
+   },
+   {
+    "D": 10,
+    "Q": 0.0522032508354634,
+    "Q_dft": 0.07206383925399651,
+    "Q_ratio": 0.7244028541342018,
+    "dmu": 0.6050677963304671,
+    "dmu_dft": 0.9215213684210539,
+    "Eint_meV": -15.749226777749925
+   },
+   {
+    "D": 12,
+    "Q": 0.041440443856160525,
+    "Q_dft": 0.05919274832444334,
+    "Q_ratio": 0.7000932551572016,
+    "dmu": 0.6050678018615662,
+    "dmu_dft": 0.9218409411764714,
+    "Eint_meV": -12.531071000289273
+   },
+   {
+    "D": 15,
+    "Q": 0.031571809659778904,
+    "Q_dft": 0.046237289761053305,
+    "Q_ratio": 0.6828213725963787,
+    "dmu": 0.6050678019435058,
+    "dmu_dft": 0.9216653684210527,
+    "Eint_meV": -9.551338276487797
+   },
+   {
+    "D": 18,
+    "Q": 0.02549088368749297,
+    "Q_dft": 0.037727609596757,
+    "Q_ratio": 0.6756559442791765,
+    "dmu": 0.6050678019349429,
+    "dmu_dft": 0.9215170588235302,
+    "Eint_meV": -7.711851303646711
+   },
+   {
+    "D": 20,
+    "Q": 0.02258995684018328,
+    "Q_dft": 0.0335521466442409,
+    "Q_ratio": 0.6732790327757094,
+    "dmu": 0.6050678019300912,
+    "dmu_dft": 0.9216012352941174,
+    "Eint_meV": -6.834227172952012
+   },
+   {
+    "D": 25,
+    "Q": 0.017586469407797845,
+    "Q_dft": 0.026301169257387638,
+    "Q_ratio": 0.6686573222541445,
+    "dmu": 0.6050678019203406,
+    "dmu_dft": 0.9217275294117653,
+    "Eint_meV": -5.320503185068048
+   },
+   {
+    "D": 30,
+    "Q": 0.014397534484141605,
+    "Q_dft": 0.02159734999884818,
+    "Q_ratio": 0.6666343086031132,
+    "dmu": 0.605067801912951,
+    "dmu_dft": 0.9215902941176464,
+    "Eint_meV": -4.35574227112312
+   }
+  ],
+  "Pb2F2_Ni2As2": [
+   {
+    "D": 6,
+    "Q": 0.42633801558083506,
+    "Q_dft": 0.2946334675457156,
+    "Q_ratio": 1.447011499176291,
+    "dmu": 1.8044092994451286,
+    "dmu_dft": 1.8543135294117645,
+    "Eint_meV": -517.9529321375611
+   },
+   {
+    "D": 8,
+    "Q": 0.28621287655754457,
+    "Q_dft": 0.22646746258975445,
+    "Q_ratio": 1.2638145598691097,
+    "dmu": 1.8043539143498446,
+    "dmu_dft": 1.854744882352941,
+    "Eint_meV": -276.99029019612453
+   },
+   {
+    "D": 10,
+    "Q": 0.20488302938174652,
+    "Q_dft": 0.1780149821253132,
+    "Q_ratio": 1.1509313819300875,
+    "dmu": 1.8043508827872325,
+    "dmu_dft": 1.8549210000000014,
+    "Eint_meV": -185.84398619091758
+   },
+   {
+    "D": 12,
+    "Q": 0.15838716832393118,
+    "Q_dft": 0.14456690432358582,
+    "Q_ratio": 1.0955977031189055,
+    "dmu": 1.804350778167189,
+    "dmu_dft": 1.8548382352941175,
+    "Eint_meV": -143.067859433323
+   },
+   {
+    "D": 15,
+    "Q": 0.11776149604758646,
+    "Q_dft": 0.111431972528026,
+    "Q_ratio": 1.0568016824611852,
+    "dmu": 1.8043507758335882,
+    "dmu_dft": 1.8547197058823532,
+    "Eint_meV": -106.2517888453911
+   },
+   {
+    "D": 18,
+    "Q": 0.093686193710383,
+    "Q_dft": 0.09030369733146941,
+    "Q_ratio": 1.037456897988327,
+    "dmu": 1.8043507758294857,
+    "dmu_dft": 1.8548284210526322,
+    "Eint_meV": -84.52179521346892
+   },
+   {
+    "D": 20,
+    "Q": 0.08244813854649125,
+    "Q_dft": 0.08007575509369866,
+    "Q_ratio": 1.0296267384555613,
+    "dmu": 1.8043507758290807,
+    "dmu_dft": 1.8548424117647064,
+    "Eint_meV": -74.38272900770215
+   },
+   {
+    "D": 25,
+    "Q": 0.06342718356804145,
+    "Q_dft": 0.062417692094574345,
+    "Q_ratio": 1.0161731624414683,
+    "dmu": 1.8043507758283182,
+    "dmu_dft": 1.8548387058823521,
+    "Eint_meV": -57.22244447441227
+   },
+   {
+    "D": 30,
+    "Q": 0.0515373967544307,
+    "Q_dft": 0.05110960071506519,
+    "Q_ratio": 1.0083701698581145,
+    "dmu": 1.8043507758277288,
+    "dmu_dft": 1.8550365882352944,
+    "Eint_meV": -46.49577092060042
+   }
+  ],
+  "Pb2F2_Cr2Si2": [
+   {
+    "D": 6,
+    "Q": 0.39602370657479946,
+    "Q_dft": 0.3422315784640671,
+    "Q_ratio": 1.1571804926715152,
+    "dmu": 1.8735525605293852,
+    "dmu_dft": 2.032727294117647,
+    "Eint_meV": -645.9619873551858
+   },
+   {
+    "D": 8,
+    "Q": 0.28522384367377385,
+    "Q_dft": 0.2602662192565477,
+    "Q_ratio": 1.0958926766928023,
+    "dmu": 1.873650508613335,
+    "dmu_dft": 2.033480647058823,
+    "Eint_meV": -293.22504145202544
+   },
+   {
+    "D": 10,
+    "Q": 0.21171151212781258,
+    "Q_dft": 0.20492687223543637,
+    "Q_ratio": 1.0331076145278861,
+    "dmu": 1.8736551350483914,
+    "dmu_dft": 2.0334110588235297,
+    "Eint_meV": -197.30453982090523
+   },
+   {
+    "D": 12,
+    "Q": 0.1664035681924595,
+    "Q_dft": 0.1673567371928394,
+    "Q_ratio": 0.9943045674983398,
+    "dmu": 1.873655275771299,
+    "dmu_dft": 2.033401764705883,
+    "Eint_meV": -155.71661185192198
+   },
+   {
+    "D": 15,
+    "Q": 0.12534454382344107,
+    "Q_dft": 0.13010602428777718,
+    "Q_ratio": 0.9634030746047212,
+    "dmu": 1.8736552785063614,
+    "dmu_dft": 2.0334952941176465,
+    "Eint_meV": -117.41659957834116
+   },
+   {
+    "D": 18,
+    "Q": 0.1004573188389466,
+    "Q_dft": 0.1057773024728558,
+    "Q_ratio": 0.9497058110810266,
+    "dmu": 1.8736552784846996,
+    "dmu_dft": 2.0335186315789477,
+    "Eint_meV": -94.11074900140193
+   },
+   {
+    "D": 20,
+    "Q": 0.08871127919076283,
+    "Q_dft": 0.0939332996224434,
+    "Q_ratio": 0.9444071436575738,
+    "dmu": 1.8736552784713396,
+    "dmu_dft": 2.033447117647059,
+    "Eint_meV": -83.10711451260744
+   },
+   {
+    "D": 25,
+    "Q": 0.06864491121613592,
+    "Q_dft": 0.07326189231227487,
+    "Q_ratio": 0.9369797728338859,
+    "dmu": 1.8736552784449745,
+    "dmu_dft": 2.033467294117647,
+    "Eint_meV": -64.30844904173227
+   },
+   {
+    "D": 30,
+    "Q": 0.055981865948012355,
+    "Q_dft": 0.06000226641229227,
+    "Q_ratio": 0.9329958565789062,
+    "dmu": 1.8736552784254785,
+    "dmu_dft": 2.0334310588235294,
+    "Eint_meV": -52.44535928598992
+   }
+  ],
+  "Y2O2_Co2As2": [
+   {
+    "D": 6,
+    "Q": 0.3657704472028973,
+    "Q_dft": 0.14720856082171035,
+    "Q_ratio": 2.484709076436765,
+    "dmu": 1.3401045854953633,
+    "dmu_dft": 0.8254492352941183,
+    "Eint_meV": -457.38868012585954
+   },
+   {
+    "D": 8,
+    "Q": 0.20950169680915098,
+    "Q_dft": 0.10933561052639107,
+    "Q_ratio": 1.9161341469674436,
+    "dmu": 1.3397595131418318,
+    "dmu_dft": 0.8280597058823531,
+    "Eint_meV": -148.526575091104
+   },
+   {
+    "D": 10,
+    "Q": 0.1453199216069696,
+    "Q_dft": 0.08389762860894207,
+    "Q_ratio": 1.7321100013961654,
+    "dmu": 1.3397399990961425,
+    "dmu_dft": 0.8327511764705875,
+    "Eint_meV": -97.62116970757262
+   },
+   {
+    "D": 12,
+    "Q": 0.11030679067180627,
+    "Q_dft": 0.0676018159999267,
+    "Q_ratio": 1.631713424265494,
+    "dmu": 1.3397392949867741,
+    "dmu_dft": 0.8361826470588234,
+    "Eint_meV": -73.9006194282652
+   },
+   {
+    "D": 15,
+    "Q": 0.08090977460542903,
+    "Q_dft": 0.05097341867430089,
+    "Q_ratio": 1.5872934700026518,
+    "dmu": 1.3397392785252733,
+    "dmu_dft": 0.8280827647058828,
+    "Eint_meV": -54.19568404928299
+   },
+   {
+    "D": 18,
+    "Q": 0.06389616646592144,
+    "Q_dft": 0.04045439545160159,
+    "Q_ratio": 1.5794616568270037,
+    "dmu": 1.3397392785240063,
+    "dmu_dft": 0.8296334736842095,
+    "Eint_meV": -42.80187103346833
+   },
+   {
+    "D": 25,
+    "Q": 0.04286753459254311,
+    "Q_dft": 0.026925297368248897,
+    "Q_ratio": 1.5920914078034945,
+    "dmu": 1.3397392785626931,
+    "dmu_dft": 0.8276300000000001,
+    "Eint_meV": -28.71565995170755
+   }
+  ],
+  "La2O2_Pd2As2": [
+   {
+    "D": 6,
+    "Q": 0.5377176329973024,
+    "Q_dft": 0.23693015309598814,
+    "Q_ratio": 2.2695196283415027,
+    "dmu": 1.6403611135867586,
+    "dmu_dft": 1.1848898823529415,
+    "Eint_meV": -748.9554309168653
+   },
+   {
+    "D": 8,
+    "Q": 0.31501664601927093,
+    "Q_dft": 0.18184309375122767,
+    "Q_ratio": 1.7323541935017488,
+    "dmu": 1.640011931959702,
+    "dmu_dft": 1.1851402941176472,
+    "Eint_meV": -297.16331590572764
+   },
+   {
+    "D": 10,
+    "Q": 0.2168523644911411,
+    "Q_dft": 0.14254679738101106,
+    "Q_ratio": 1.5212713892934393,
+    "dmu": 1.6399929765485515,
+    "dmu_dft": 1.1852344705882363,
+    "Eint_meV": -178.15198224259632
+   },
+   {
+    "D": 12,
+    "Q": 0.16316493379177466,
+    "Q_dft": 0.11664016993619856,
+    "Q_ratio": 1.3988742804560799,
+    "dmu": 1.6399923193255297,
+    "dmu_dft": 1.1862219999999986,
+    "Eint_meV": -133.74689869056056
+   },
+   {
+    "D": 15,
+    "Q": 0.11879780037726118,
+    "Q_dft": 0.08928333134496144,
+    "Q_ratio": 1.330570875746846,
+    "dmu": 1.639992304590985,
+    "dmu_dft": 1.1871520000000002,
+    "Eint_meV": -97.40333496456088
+   },
+   {
+    "D": 18,
+    "Q": 0.09341581106706709,
+    "Q_dft": 0.07083166444453354,
+    "Q_ratio": 1.3188425233211711,
+    "dmu": 1.6399923046014,
+    "dmu_dft": 1.185623473684211,
+    "Eint_meV": -76.60001014503592
+   },
+   {
+    "D": 20,
+    "Q": 0.08177081512551965,
+    "Q_dft": 0.061977002325103094,
+    "Q_ratio": 1.319373510460981,
+    "dmu": 1.639992304618332,
+    "dmu_dft": 1.1854862352941176,
+    "Eint_meV": -67.05169310987458
+   },
+   {
+    "D": 25,
+    "Q": 0.06234252021011333,
+    "Q_dft": 0.04691332972985028,
+    "Q_ratio": 1.3288871322737443,
+    "dmu": 1.6399923046517992,
+    "dmu_dft": 1.1857141764705883,
+    "Eint_meV": -51.120626512371814
+   },
+   {
+    "D": 30,
+    "Q": 0.05037396089772539,
+    "Q_dft": 0.03763668089684154,
+    "Q_ratio": 1.3384272921354434,
+    "dmu": 1.6399923046765785,
+    "dmu_dft": 1.1854425294117652,
+    "Eint_meV": -41.30645411254363
+   }
+  ]
+ },
+ "levels": {
+  "CaFeAsF_anion_D+30.00_q+0.00": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -1.244216671337953,
+   "W_label": -4.9891350013700535,
+   "res": 3.7449183300321005,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_anion_D+30.00_q+0.05": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -2.249505659277261,
+   "W_label": -6.084577997259894,
+   "res": 3.835072337982633,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_anion_D+30.00_q+0.15": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -4.260083635155873,
+   "W_label": -8.28182598835455,
+   "res": 4.021742353198677,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "CaFeAsF_anion_D+30.00_q+0.30": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -7.27595059897379,
+   "W_label": -11.591462975339049,
+   "res": 4.315512376365259,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_anion_D+30.00_q-0.05": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": -0.2389276833986464,
+   "W_label": -3.895801105856976,
+   "res": 3.6568734224583297,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_anion_D+30.00_q-0.15": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 1.7716502924799653,
+   "W_label": -1.7153615145225602,
+   "res": 3.4870118070025256,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_anion_D+30.00_q-0.30": {
+   "comp": "CaFeAsF",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 4.787517256297884,
+   "W_label": -1.0111025955473283,
+   "res": 5.798619851845212,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "CaFeAsF_cation_D+30.00_q+0.00": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.42281941985110455,
+   "W_label": -3.7345780020307524,
+   "res": 4.157397421881857,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_cation_D+30.00_q+0.05": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.5891193845606784,
+   "W_label": -4.669179999830771,
+   "res": 4.080060615270092,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_cation_D+30.00_q+0.15": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -2.612996993384246,
+   "W_label": -6.555441995600035,
+   "res": 3.9424450022157895,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "CaFeAsF_cation_D+30.00_q+0.30": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -5.6488134066195945,
+   "W_label": -9.400319989169319,
+   "res": 3.751506582549724,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_cation_D+30.00_q-0.05": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.4347582242628898,
+   "W_label": -2.8107293040953514,
+   "res": 4.245487528358241,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_cation_D+30.00_q-0.15": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.458635833086457,
+   "W_label": -0.9922543083599322,
+   "res": 4.450890141446389,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "CaFeAsF_cation_D+30.00_q-0.30": {
+   "comp": "CaFeAsF",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 6.494452246321808,
+   "W_label": -1.1011193964123367,
+   "res": 7.595571642734145,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "LaFeAsO_anion_D+30.00_q+0.00": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -1.2556855651087317,
+   "W_label": -5.024346010260846,
+   "res": 3.768660445152114,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_anion_D+30.00_q+0.05": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -2.2121056924847933,
+   "W_label": -6.0666360071036625,
+   "res": 3.854530314618869,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_anion_D+30.00_q+0.15": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -4.124945947236917,
+   "W_label": -8.155758000789296,
+   "res": 4.0308120535523795,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "LaFeAsO_anion_D+30.00_q+0.30": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -6.994206329365104,
+   "W_label": -11.298319991580845,
+   "res": 4.304113662215741,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_anion_D+30.00_q-0.05": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": -0.29926543773267017,
+   "W_label": -3.983818713312789,
+   "res": 3.684553275580119,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_anion_D+30.00_q-0.15": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 1.613574817019454,
+   "W_label": -1.908625419548226,
+   "res": 3.52220023656768,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_anion_D+30.00_q-0.30": {
+   "comp": "LaFeAsO",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 4.482835199147641,
+   "W_label": -0.935912608471775,
+   "res": 5.418747807619416,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "LaFeAsO_cation_D+30.00_q+0.00": {
+   "comp": "LaFeAsO",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.5681591064602802,
+   "W_label": -3.436162001822927,
+   "res": 4.004321108283207,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_cation_D+30.00_q+0.05": {
+   "comp": "LaFeAsO",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.3618525884487635,
+   "W_label": -4.250427000130209,
+   "res": 3.8885744116814456,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_cation_D+30.00_q+0.15": {
+   "comp": "LaFeAsO",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -2.221875978266861,
+   "W_label": -5.897754997135401,
+   "res": 3.6758790188685397,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "LaFeAsO_cation_D+30.00_q+0.30": {
+   "comp": "LaFeAsO",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -5.011911062994001,
+   "W_label": -8.405124992578083,
+   "res": 3.393213929584082,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_cation_D+30.00_q-0.05": {
+   "comp": "LaFeAsO",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.4981708013693298,
+   "W_label": -2.6282360032552265,
+   "res": 4.126406804624557,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "LaFeAsO_cation_D+30.00_q-0.15": {
+   "comp": "LaFeAsO",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.358194191187422,
+   "W_label": -1.0334173063411822,
+   "res": 4.391611497528604,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q+0.00": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -1.3985706212180768,
+   "W_label": -5.019540002078015,
+   "res": 3.6209693808599384,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q+0.05": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -2.397681952867395,
+   "W_label": -6.107265999220744,
+   "res": 3.709584046353349,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q+0.15": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -4.395904616166031,
+   "W_label": -8.2889049929867,
+   "res": 3.8930003768206687,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q+0.30": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -7.393238611113982,
+   "W_label": -11.574608983895384,
+   "res": 4.1813703727814024,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q-0.05": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": -0.39945928956876,
+   "W_label": -3.933998805272963,
+   "res": 3.534539515704203,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q-0.15": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 1.5987633737298765,
+   "W_label": -1.7692106013953146,
+   "res": 3.3679739751251914,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_anion_D+30.00_q-0.30": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 4.596097368677828,
+   "W_label": -0.9900380986492903,
+   "res": 5.586135467327118,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q+0.00": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.34071748996637125,
+   "W_label": -3.177324999614532,
+   "res": 3.5180424895809033,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q+0.05": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.6925443670933125,
+   "W_label": -4.17360999794417,
+   "res": 3.4810656308508574,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q+0.15": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -2.7590680812126784,
+   "W_label": -6.1959899951174044,
+   "res": 3.436921913904726,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q+0.30": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -5.858853652391729,
+   "W_label": -9.290853990491787,
+   "res": 3.4320003381000577,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q-0.05": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.373979347026053,
+   "W_label": -2.1940963010664616,
+   "res": 3.5680756480925147,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q-0.15": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.4405030611454186,
+   "W_label": -0.27660271710009576,
+   "res": 3.7171057782455144,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Cr2As2_cation_D+30.00_q-0.30": {
+   "comp": "Bi2O2_Cr2As2",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 6.540288632324468,
+   "W_label": -1.2277182932543083,
+   "res": 7.768006925578776,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q+0.00": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -0.20288048519477636,
+   "W_label": -4.036735001053942,
+   "res": 3.8338545158591657,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q+0.05": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -1.2608609853679207,
+   "W_label": -5.128156998946057,
+   "res": 3.8672960135781365,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q+0.15": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -3.3768219857142094,
+   "W_label": -7.3183489947302895,
+   "res": 3.94152700901608,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q+0.30": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -6.550763486233642,
+   "W_label": -10.614954988230977,
+   "res": 4.064191501997335,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q-0.05": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": 0.8551000149783679,
+   "W_label": -2.9490850031618265,
+   "res": 3.8041850181401946,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q-0.15": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 2.9710610153246564,
+   "W_label": -0.7892820073951611,
+   "res": 3.7603430227198174,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_anion_D+30.00_q-0.30": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 6.145002515844088,
+   "W_label": -1.1641327934304269,
+   "res": 7.309135309274515,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Bi2O2_Fe2Bi2_cation_D+30.00_q+0.00": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.40218731671817426,
+   "W_label": -3.115146000260797,
+   "res": 3.5173333169789713,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_cation_D+30.00_q+0.05": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.7333185074397119,
+   "W_label": -4.240394999130678,
+   "res": 3.507076491690966,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_cation_D+30.00_q+0.15": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -3.0043301557554836,
+   "W_label": -6.499461997131236,
+   "res": 3.495131841375753,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_cation_D+30.00_q+0.30": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -6.410847628229141,
+   "W_label": -9.904251993914745,
+   "res": 3.4934043656856035,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_cation_D+30.00_q-0.05": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.5376931408760615,
+   "W_label": -2.007190501286597,
+   "res": 3.5448836421626586,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Bi2O2_Fe2Bi2_cation_D+30.00_q-0.30": {
+   "comp": "Bi2O2_Fe2Bi2",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 7.215222261665492,
+   "W_label": -1.2855787955403768,
+   "res": 8.50080105720587,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q+0.00": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -0.9247145388178912,
+   "W_label": -4.515333993442294,
+   "res": 3.5906194546244024,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q+0.05": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -1.7749676921145825,
+   "W_label": -5.452030991393011,
+   "res": 3.6770632992784282,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q+0.15": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -3.475473998707968,
+   "W_label": -7.331822987089517,
+   "res": 3.8563489883815487,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q+0.30": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -6.026233458598046,
+   "W_label": -10.14612198053181,
+   "res": 4.119888521933763,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q-0.05": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": -0.07446138552119791,
+   "W_label": -3.582263795635027,
+   "res": 3.507802410113829,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q-0.15": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 1.6260449210721881,
+   "W_label": -1.7243332999999998,
+   "res": 3.350378221072188,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_anion_D+30.00_q-0.30": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 4.176804380962262,
+   "W_label": -0.9177237720344363,
+   "res": 5.094528152996698,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q+0.00": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.7152777658586906,
+   "W_label": -3.3298770001015576,
+   "res": 4.045154765960248,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q+0.05": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.1309804954828293,
+   "W_label": -4.050769998882863,
+   "res": 3.9197895034000343,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q+0.15": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -1.8234970181658658,
+   "W_label": -5.517878996750147,
+   "res": 3.694381978584281,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q+0.30": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -4.362271802190422,
+   "W_label": -7.778395993601853,
+   "res": 3.4161241914114306,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q-0.05": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.5615360272002061,
+   "W_label": -2.6156850011171366,
+   "res": 4.1772210283173425,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q-0.15": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.254052549883243,
+   "W_label": -1.1998349032498523,
+   "res": 4.453887453133095,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "La2O2_Pd2As2_cation_D+30.00_q-0.30": {
+   "comp": "La2O2_Pd2As2",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 5.792827333907798,
+   "W_label": -0.9550797987203705,
+   "res": 6.7479071326281685,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q+0.00": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -1.0721516574436587,
+   "W_label": -4.925935000818013,
+   "res": 3.8537833433743547,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q+0.05": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -1.956602364564749,
+   "W_label": -5.866052999999999,
+   "res": 3.90945063543525,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q+0.15": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -3.7255037788069334,
+   "W_label": -7.751820998282174,
+   "res": 4.02631721947524,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q+0.30": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -6.378855900170208,
+   "W_label": -10.59085999566453,
+   "res": 4.212004095494322,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q-0.05": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": -0.18770095032256673,
+   "W_label": -3.9878502016851067,
+   "res": 3.80014925136254,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q-0.15": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 1.5812004639196169,
+   "W_label": -2.118599383398026,
+   "res": 3.6997998473176428,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_anion_D+30.00_q-0.30": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 4.234552585282894,
+   "W_label": -0.814648701521504,
+   "res": 5.049201286804398,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q+0.00": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.8015036209818192,
+   "W_label": -2.892497001007311,
+   "res": 3.6940006219891304,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q+0.05": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.04508565103818893,
+   "W_label": -3.699542000644679,
+   "res": 3.65445634960649,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q+0.15": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -1.7382641950782065,
+   "W_label": -5.341676999758246,
+   "res": 3.603412804680039,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q+0.30": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -4.278032011138231,
+   "W_label": -7.828157998509179,
+   "res": 3.550125987370948,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q-0.05": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.6480928930018284,
+   "W_label": -2.0999343014585867,
+   "res": 3.7480271944604153,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q-0.15": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.3412714370418444,
+   "W_label": -0.5632075223039227,
+   "res": 3.904478959345767,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Cr2Si2_cation_D+30.00_q-0.30": {
+   "comp": "Pb2F2_Cr2Si2",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 5.88103925310187,
+   "W_label": -1.1122564995326076,
+   "res": 6.993295752634477,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q+0.00": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -1.0087701404855736,
+   "W_label": -4.76665699669147,
+   "res": 3.7578868562058965,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q+0.05": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -1.9319960902554487,
+   "W_label": -5.769293994356038,
+   "res": 3.837297904100589,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q+0.15": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -3.778447989795196,
+   "W_label": -7.7854649902690305,
+   "res": 4.007017000473835,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q+0.30": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -6.5481258391048165,
+   "W_label": -10.847124983457352,
+   "res": 4.2989991443525355,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q-0.05": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": -0.08554419071570152,
+   "W_label": -3.767287998851746,
+   "res": 3.6817438081360443,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q-0.15": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 1.7609077088240421,
+   "W_label": -1.7814803031917579,
+   "res": 3.5423880120158,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_anion_D+30.00_q-0.30": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 4.530585558133666,
+   "W_label": -0.9370737950566677,
+   "res": 5.467659353190333,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q+0.00": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.7955806353421524,
+   "W_label": -2.9116169990424323,
+   "res": 3.7071976343845847,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q+0.05": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.097743173874345,
+   "W_label": -3.780560997989108,
+   "res": 3.682817824114763,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q+0.15": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -1.8843907923073373,
+   "W_label": -5.517488995786703,
+   "res": 3.6330982034793657,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q+0.30": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -4.56436221995683,
+   "W_label": -8.126952992530972,
+   "res": 3.5625907725741426,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q-0.05": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.6889044445586492,
+   "W_label": -2.060155900076605,
+   "res": 3.7490603446352546,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q-0.15": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.4755520629916425,
+   "W_label": -0.4276966192106405,
+   "res": 3.903248682202283,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Pb2F2_Ni2As2_cation_D+30.00_q-0.30": {
+   "comp": "Pb2F2_Ni2As2",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 6.155523490641133,
+   "W_label": -1.1632286948770134,
+   "res": 7.3187521855181465,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q+0.00": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": 0.0,
+   "W_model": -0.9815065564315544,
+   "W_label": -4.903521007623946,
+   "res": 3.922014451192392,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q+0.05": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": 0.05,
+   "W_model": -1.9794662013656261,
+   "W_label": -5.983478004574367,
+   "res": 4.0040118032087415,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q+0.15": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": 0.15,
+   "W_model": -3.9753854912337654,
+   "W_label": -8.15184999822108,
+   "res": 4.176464506987314,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q+0.30": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": 0.3,
+   "W_model": -6.969264426035981,
+   "W_label": -11.418416988818212,
+   "res": 4.449152562782231,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q-0.05": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": -0.05,
+   "W_model": 0.016453088502517144,
+   "W_label": -3.8266193109276565,
+   "res": 3.8430723994301736,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q-0.15": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": -0.15,
+   "W_model": 2.01237237837066,
+   "W_label": -1.6821467072199539,
+   "res": 3.6945190855906143,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_anion_D+30.00_q-0.30": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "anion",
+   "q": -0.3,
+   "W_model": 5.006251313172875,
+   "W_label": -1.0092103038627998,
+   "res": 6.015461617035674,
+   "held_out": false,
+   "excluded_q": true
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q+0.00": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": 0.0,
+   "W_model": 0.35823272215006363,
+   "W_label": -4.075622999117918,
+   "res": 4.433855721267982,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q+0.05": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": 0.05,
+   "W_model": -0.6484203869937005,
+   "W_label": -4.977193997479766,
+   "res": 4.328773610486065,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q+0.15": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": 0.15,
+   "W_model": -2.661726605281233,
+   "W_label": -6.789761994455486,
+   "res": 4.128035389174253,
+   "held_out": true,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q+0.30": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": 0.3,
+   "W_model": -5.681685932712531,
+   "W_label": -9.544509989793054,
+   "res": 3.8628240570805232,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q-0.05": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": -0.05,
+   "W_model": 1.364885831293831,
+   "W_label": -3.1774733007056657,
+   "res": 4.542359131999497,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q-0.15": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": -0.15,
+   "W_model": 3.3781920495813624,
+   "W_label": -1.3909316038282349,
+   "res": 4.769123653409597,
+   "held_out": false,
+   "excluded_q": false
+  },
+  "Y2O2_Co2As2_cation_D+30.00_q-0.30": {
+   "comp": "Y2O2_Co2As2",
+   "layer": "cation",
+   "q": -0.3,
+   "W_model": 6.39815137701266,
+   "W_label": -1.0085927531106782,
+   "res": 7.406744130123338,
+   "held_out": false,
+   "excluded_q": true
+  }
+ },
+ "valid_pairings": {
+  "Pb2F2_Co2As2": [
+   {
+    "D": 6,
+    "Q": 0.4081754319929608,
+    "dmu": 1.8627312400419187,
+    "W_cat": 0.7793355884899,
+    "W_an": -1.0833956515520187,
+    "Eint_meV": -500.59602626095057
+   },
+   {
+    "D": 10,
+    "Q": 0.1969690103067011,
+    "dmu": 1.8626771994056952,
+    "W_cat": 0.7793513908159625,
+    "W_an": -1.0833258085897326,
+    "Eint_meV": -184.4539462295245
+   },
+   {
+    "D": 15,
+    "Q": 0.11354927179049734,
+    "dmu": 1.8626771134682825,
+    "W_cat": 0.7793513982687486,
+    "W_an": -1.083325715199534,
+    "Eint_meV": -105.7610579389916
+   }
+  ]
+ },
+ "test_pairings": {
+  "Bi2O2_Co2As2": [
+   {
+    "D": 6,
+    "Q": 0.30821757342141,
+    "dmu": 1.3259631242046441,
+    "W_cat": 0.32194205977700563,
+    "W_an": -1.0040210644276384,
+    "Eint_meV": -277.5051965096722
+   },
+   {
+    "D": 10,
+    "Q": 0.13802985043140825,
+    "dmu": 1.3258273033564587,
+    "W_cat": 0.32192985150148057,
+    "W_an": -1.0038974518549781,
+    "Eint_meV": -92.08285158896956
+   },
+   {
+    "D": 15,
+    "Q": 0.07871358423200192,
+    "dmu": 1.3258270814369508,
+    "W_cat": 0.32192982018532856,
+    "W_an": -1.0038972612516224,
+    "Eint_meV": -52.18393240672725
+   }
+  ],
+  "Bi2O2_Cr2Si2": [
+   {
+    "D": 6,
+    "Q": 0.26889194745767275,
+    "dmu": 1.1970274248633728,
+    "W_cat": 0.12585874722169718,
+    "W_an": -1.0711686776416756,
+    "Eint_meV": -321.6250009384112
+   },
+   {
+    "D": 10,
+    "Q": 0.13451860559089934,
+    "dmu": 1.1970828392782016,
+    "W_cat": 0.1258162346160956,
+    "W_an": -1.071266604662106,
+    "Eint_meV": -80.30111856263034
+   },
+   {
+    "D": 15,
+    "Q": 0.07825592050048724,
+    "dmu": 1.1970829151188402,
+    "W_cat": 0.1258161344057187,
+    "W_an": -1.0712667807131215,
+    "Eint_meV": -46.83911835020638
+   }
+  ],
+  "Bi2O2_Fe2As2": [
+   {
+    "D": 6,
+    "Q": 0.3506395869187173,
+    "dmu": 1.572282331974111,
+    "W_cat": 0.32446499402043655,
+    "W_an": -1.2478173379536746,
+    "Eint_meV": -445.9015152397896
+   },
+   {
+    "D": 10,
+    "Q": 0.1635116380945223,
+    "dmu": 1.5721822097716251,
+    "W_cat": 0.32445608821212385,
+    "W_an": -1.2477261215595012,
+    "Eint_meV": -128.86177346242533
+   },
+   {
+    "D": 15,
+    "Q": 0.09328405745171198,
+    "dmu": 1.5721820402625837,
+    "W_cat": 0.324456067697569,
+    "W_an": -1.2477259725650147,
+    "Eint_meV": -73.33249764663208
+   }
+  ],
+  "Bi2O2_Ni2As2": [
+   {
+    "D": 6,
+    "Q": 0.2812803855476993,
+    "dmu": 1.1249376013879453,
+    "W_cat": 0.2829317686199939,
+    "W_an": -0.8420058327679514,
+    "Eint_meV": -226.69820608124525
+   },
+   {
+    "D": 10,
+    "Q": 0.12169644474045127,
+    "dmu": 1.1247546661852454,
+    "W_cat": 0.2829141996057193,
+    "W_an": -0.8418404665795263,
+    "Eint_meV": -69.04403987042684
+   },
+   {
+    "D": 15,
+    "Q": 0.06890384190341459,
+    "dmu": 1.1247543479224291,
+    "W_cat": 0.28291415647810597,
+    "W_an": -0.8418401914443232,
+    "Eint_meV": -38.75326985333771
+   }
+  ],
+  "La2O2_Cr2Si2": [
+   {
+    "D": 6,
+    "Q": 0.4275419227069581,
+    "dmu": 1.7280965335031961,
+    "W_cat": 0.6854322817796641,
+    "W_an": -1.042664251723532,
+    "Eint_meV": -686.0036896296577
+   },
+   {
+    "D": 10,
+    "Q": 0.20237708637553542,
+    "dmu": 1.728015452982921,
+    "W_cat": 0.6852914291432267,
+    "W_an": -1.0427240238396944,
+    "Eint_meV": -175.40428749332193
+   },
+   {
+    "D": 15,
+    "Q": 0.11623954390762448,
+    "dmu": 1.728015302280042,
+    "W_cat": 0.6852911850177202,
+    "W_an": -1.0427241172623218,
+    "Eint_meV": -100.44017753510559
+   }
+  ],
+  "Pb2F2_Cr2As2": [
+   {
+    "D": 6,
+    "Q": 0.47033772801346885,
+    "dmu": 2.178459451492813,
+    "W_cat": 0.7757005561409697,
+    "W_an": -1.4027588953518433,
+    "Eint_meV": -542.6429111588291
+   },
+   {
+    "D": 10,
+    "Q": 0.22847041740529428,
+    "dmu": 2.178416346500517,
+    "W_cat": 0.7757051453201973,
+    "W_an": -1.4027112011803198,
+    "Eint_meV": -249.41690646095793
+   },
+   {
+    "D": 15,
+    "Q": 0.13129044425196024,
+    "dmu": 2.1784162821601063,
+    "W_cat": 0.7757051458694086,
+    "W_an": -1.4027111362906974,
+    "Eint_meV": -143.00773475830653
+   }
+  ],
+  "Pb2F2_Fe2As2": [
+   {
+    "D": 6,
+    "Q": 0.43993498399003395,
+    "dmu": 2.0360422134013216,
+    "W_cat": 0.782159602621337,
+    "W_an": -1.2538826107799845,
+    "Eint_meV": -599.4493283865552
+   },
+   {
+    "D": 10,
+    "Q": 0.2152487303597459,
+    "dmu": 2.0360013412338303,
+    "W_cat": 0.7821711598520544,
+    "W_an": -1.2538301813817756,
+    "Eint_meV": -219.63980818257767
+   },
+   {
+    "D": 15,
+    "Q": 0.12405868826832767,
+    "dmu": 2.0360012728589196,
+    "W_cat": 0.7821711651212521,
+    "W_an": -1.2538301077376677,
+    "Eint_meV": -126.29697246399729
+   }
+  ],
+  "Pb2F2_Fe2Bi2": [
+   {
+    "D": 6,
+    "Q": 0.15411223500367943,
+    "dmu": 0.9614339096437419,
+    "W_cat": 0.7562921087600611,
+    "W_an": -0.20514180088368067,
+    "Eint_meV": -165.27420556737837
+   },
+   {
+    "D": 10,
+    "Q": 0.08374080236452952,
+    "dmu": 0.9614372360507386,
+    "W_cat": 0.7562920863286796,
+    "W_an": -0.20514514972205897,
+    "Eint_meV": -40.165758022524756
+   },
+   {
+    "D": 15,
+    "Q": 0.050771472775699045,
+    "dmu": 0.9614372387599048,
+    "W_cat": 0.7562920861505894,
+    "W_an": -0.2051451526093154,
+    "Eint_meV": -24.40626291350867
+   }
+  ],
+  "Pb2F2_Pd2As2": [
+   {
+    "D": 6,
+    "Q": 0.4761165423500826,
+    "dmu": 1.8114330636524267,
+    "W_cat": 0.8009835082280139,
+    "W_an": -1.0104495554244128,
+    "Eint_meV": -643.9336150901838
+   },
+   {
+    "D": 10,
+    "Q": 0.23092557942597114,
+    "dmu": 1.8112993137937987,
+    "W_cat": 0.8010336583208568,
+    "W_an": -1.010265655472942,
+    "Eint_meV": -210.95824253576723
+   },
+   {
+    "D": 15,
+    "Q": 0.1311348516945604,
+    "dmu": 1.8112990532372182,
+    "W_cat": 0.8010337266354495,
+    "W_an": -1.0102653266017687,
+    "Eint_meV": -118.78179165188385
+   }
+  ],
+  "Y2O2_Cr2As2": [
+   {
+    "D": 6,
+    "Q": 0.44177252423428515,
+    "dmu": 1.716344353882923,
+    "W_cat": 0.3353872829364278,
+    "W_an": -1.3809570709464953,
+    "Eint_meV": -452.77578219246806
+   },
+   {
+    "D": 10,
+    "Q": 0.18266479974804195,
+    "dmu": 1.716137671809385,
+    "W_cat": 0.33534803159117277,
+    "W_an": -1.3807896402182123,
+    "Eint_meV": -157.1096546866073
+   },
+   {
+    "D": 15,
+    "Q": 0.10173066980119438,
+    "dmu": 1.7161372853095018,
+    "W_cat": 0.3353479747910359,
+    "W_an": -1.3807893105184659,
+    "Eint_meV": -87.29125165945106
+   }
+  ],
+  "Y2O2_Cr2Si2": [
+   {
+    "D": 6,
+    "Q": 0.2588960067086279,
+    "dmu": 1.151142207964829,
+    "W_cat": 0.370749027260978,
+    "W_an": -0.780393180703851,
+    "Eint_meV": -232.67990624719204
+   },
+   {
+    "D": 10,
+    "Q": 0.12231595740148316,
+    "dmu": 1.1511531153325498,
+    "W_cat": 0.3706861632051837,
+    "W_an": -0.780466952127366,
+    "Eint_meV": -70.3602537692376
+   },
+   {
+    "D": 15,
+    "Q": 0.06936938203863074,
+    "dmu": 1.1511531644771216,
+    "W_cat": 0.3706860501607511,
+    "W_an": -0.7804671143163705,
+    "Eint_meV": -39.92954433298479
+   }
+  ],
+  "Y2O2_Fe2As2": [
+   {
+    "D": 6,
+    "Q": 0.41050571713036055,
+    "dmu": 1.5921412544872766,
+    "W_cat": 0.3477029972177284,
+    "W_an": -1.2444382572695483,
+    "Eint_meV": -600.9068430774746
+   },
+   {
+    "D": 10,
+    "Q": 0.17079796535740677,
+    "dmu": 1.5918858749923168,
+    "W_cat": 0.3476333691511947,
+    "W_an": -1.244252505841122,
+    "Eint_meV": -136.20917347154204
+   },
+   {
+    "D": 15,
+    "Q": 0.09528495092742495,
+    "dmu": 1.5918853675194624,
+    "W_cat": 0.34763324498871395,
+    "W_an": -1.2442521225307486,
+    "Eint_meV": -75.84053663761381
+   }
+  ],
+  "Y2O2_Fe2Bi2": [
+   {
+    "D": 6,
+    "Q": 0.0931636268664735,
+    "dmu": 0.5236915568164519,
+    "W_cat": 0.32738987337584646,
+    "W_an": -0.19630168344060542,
+    "Eint_meV": -53.56923057152585
+   },
+   {
+    "D": 10,
+    "Q": 0.046523286884311066,
+    "dmu": 0.5237010387078482,
+    "W_cat": 0.3273874429314974,
+    "W_an": -0.1963135957763508,
+    "Eint_meV": -12.24151925176642
+   },
+   {
+    "D": 15,
+    "Q": 0.027704709353775447,
+    "dmu": 0.5237010521101978,
+    "W_cat": 0.3273874414174197,
+    "W_an": -0.19631361069277808,
+    "Eint_meV": -7.255331910620555
+   }
+  ],
+  "Y2O2_Ni2As2": [
+   {
+    "D": 6,
+    "Q": 0.35327640722424847,
+    "dmu": 1.2268083175108506,
+    "W_cat": 0.39163076915212686,
+    "W_an": -0.8351775483587238,
+    "Eint_meV": -420.5814079213184
+   },
+   {
+    "D": 10,
+    "Q": 0.13798227344113867,
+    "dmu": 1.2263722190045097,
+    "W_cat": 0.391541544091934,
+    "W_an": -0.8348306749125757,
+    "Eint_meV": -84.99187933401231
+   },
+   {
+    "D": 15,
+    "Q": 0.07662880322325227,
+    "dmu": 1.2263712950860104,
+    "W_cat": 0.39154135482643176,
+    "W_an": -0.8348299402595786,
+    "Eint_meV": -46.98494532967601
+   }
+  ]
+ }
+}

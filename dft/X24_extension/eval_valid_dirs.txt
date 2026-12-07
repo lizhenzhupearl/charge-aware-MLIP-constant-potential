@@ -1,0 +1,9 @@
+eval_valid/Pb2F2_Co2As2/D+06.00_stack
+eval_valid/Pb2F2_Co2As2/D+06.00_cation
+eval_valid/Pb2F2_Co2As2/D+06.00_anion
+eval_valid/Pb2F2_Co2As2/D+10.00_stack
+eval_valid/Pb2F2_Co2As2/D+10.00_cation
+eval_valid/Pb2F2_Co2As2/D+10.00_anion
+eval_valid/Pb2F2_Co2As2/D+15.00_stack
+eval_valid/Pb2F2_Co2As2/D+15.00_cation
+eval_valid/Pb2F2_Co2As2/D+15.00_anion

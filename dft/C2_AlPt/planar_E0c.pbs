@@ -1,0 +1,8 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -P <PROJECT_ID>
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=02:00:00
+#PBS -j oe
+cd $PBS_O_WORKDIR
+bash planar_E0c.sh

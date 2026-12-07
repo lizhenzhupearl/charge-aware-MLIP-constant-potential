@@ -1,0 +1,16 @@
+2566813 gpu5 linear_2026101902 step1b/fit_linear_2026101902.log
+2566814 gpu5 mlp_2026101902 step1b/fit_mlp_2026101902.log
+2566815 gpu5 charge_2026101902 step1b/fit_charge_2026101902.log
+2566816 gpu6 linear_1 step1b/fit_linear_1.log
+2566817 gpu6 mlp_1 step1b/fit_mlp_1.log
+2566818 gpu6 charge_1 step1b/fit_charge_1.log
+2566819 gpu7 linear_2 step1b/fit_linear_2.log
+2566820 gpu7 mlp_2 step1b/fit_mlp_2.log
+2566821 gpu7 charge_2 step1b/fit_charge_2.log
+launched 2026-10-20 03:48:29 UTC
+2572285 gpu6 mlp_1 step1b/fit_mlp_1.log RELAUNCH 03:50:24UTC
+2584623 gpu6 mlp_1 step1b/fit_mlp_1.log RELAUNCH 03:55:39UTC
+2824003 gpu5 mlp_2026101902 step1b/fit_mlp_2026101902.log RERUN2 05:23:33UTC
+2824005 gpu5 mlp_2 step1b/fit_mlp_2.log RERUN2 05:23:33UTC
+2824007 gpu6 charge_1 step1b/fit_charge_1.log RERUN2 05:23:33UTC
+2824009 gpu6 mlp_1 step1b/fit_mlp_1.log RERUN2 05:23:33UTC

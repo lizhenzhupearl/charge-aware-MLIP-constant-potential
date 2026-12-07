@@ -1,0 +1,31 @@
+{
+ "m1b": {
+  "safe_solve": true,
+  "tot_floor": 0.01
+ },
+ "n_batches": 90,
+ "M1": {
+  "converged": 90,
+  "max_steps_reached": 0,
+  "diverged": 0,
+  "fallbacks": 0,
+  "steps_mean": 13.722222222222221,
+  "steps_max": 23
+ },
+ "M1b": {
+  "converged": 90,
+  "max_steps_reached": 0,
+  "diverged": 0,
+  "fallbacks": 0,
+  "steps_mean": 13.722222222222221,
+  "steps_max": 23
+ },
+ "identical_status": 90,
+ "identical_steps": 90,
+ "max_output_diff": {
+  "energy": 2.842170943040401e-14,
+  "forces": 7.244205235679146e-15,
+  "density_coefficients": 1.8041124150158794e-15,
+  "fermi_level": 1.1102230246251565e-15
+ }
+}
