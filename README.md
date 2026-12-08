@@ -51,3 +51,7 @@ See `ENVIRONMENT.md`.
 
 - Machine-specific paths and allocation details have been replaced by placeholders (`/path/to/repo`, `/path/to/envs`, `$HOME`, `#PBS -P <PROJECT_ID>`). Adjust them, and the PBS resource requests, before running.
 - The training scripts expect to be run from their own directory. The pnictide scripts read data through `x17/data -> ../x15_train/r1b/data`; recreate that link with `ln -s ../x15_train/r1b/data mlip/training/x17/data`.
+
+## License
+
+MIT; see `LICENSE`.
